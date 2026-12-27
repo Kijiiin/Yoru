@@ -19,8 +19,8 @@
 
 **Yoru** riunisce la tua libreria, le liste di [AniList](https://anilist.co/) e il calendario delle uscite. Puoi usare i file sul dispositivo, aggiungere sorgenti con le estensioni e organizzare la Home come preferisci. Su Android puoi usare Yoru anche a PC spento.
 
-> **Novità della [2.6.0](https://github.com/Kijiiin/Yoru/releases/tag/v2.6.0)**  
-> La campanella distingue la messa in onda di un episodio dalla sua disponibilità su AnimeUnity. Manga ha una pagina personalizzabile e un lettore con zoom fino al 400%. Dal menu puoi anche inviare un suggerimento allo sviluppatore.
+> **Novità della [2.6.1](https://github.com/Kijiiin/Yoru/releases/tag/v2.6.1)**  
+> Con **Diario** puoi confrontare anime e manga iniziati anno per anno. Scegli da quali fonti ricevere notifiche e scopri quando un film diventa disponibile anche se manca dal Palinsesto. In **Cerca** trovi per primi i titoli con i voti più alti.
 
 <p align="center">
   <img src="docs/yoru/yoru-windows.png" width="100%" alt="La pagina Per te su Windows con il menu laterale e i consigli personalizzati">
@@ -28,31 +28,31 @@
 
 ## Installazione
 
-| Dispositivo | Scarica Yoru 2.6.0 | Installazione |
+| Dispositivo | Scarica Yoru 2.6.1 | Installazione |
 | --- | --- | --- |
-| **Windows x64** | [Scarica il setup .exe](https://github.com/Kijiiin/Yoru/releases/download/v2.6.0/Yoru-Setup-2.6.0-Windows-x64.exe) | Chiudi Yoru anche dall’area di notifica, avvia il setup e riapri l’app dal menu Start. |
-| **Android 8 o successivo** · ARM64 o x86-64 | [Scarica il file .apk](https://github.com/Kijiiin/Yoru/releases/download/v2.6.0/Yoru-2.6.0-Android.apk) | Apri l’APK sul dispositivo. Se Yoru è già installato, scegli **Aggiorna** per conservare i dati locali. |
+| **Windows x64** | [Scarica il setup .exe](https://github.com/Kijiiin/Yoru/releases/download/v2.6.1/Yoru-Setup-2.6.1-Windows-x64.exe) | Chiudi Yoru anche dall’area di notifica, avvia il setup e riapri l’app dal menu Start. |
+| **Android 8 o successivo** · ARM64 o x86-64 | [Scarica il file .apk](https://github.com/Kijiiin/Yoru/releases/download/v2.6.1/Yoru-2.6.1-Android.apk) | Apri l’APK sul dispositivo. Se Yoru è già installato, scegli **Aggiorna** per conservare i dati locali. |
 
 Per installare Yoru basta il file del tuo dispositivo. Su Android tieni aggiornato **Android System WebView**. Il setup Windows è privo di firma Authenticode e Windows potrebbe mostrare un avviso sull’autore.
 
 ## Primi passi
 
 1. **Scegli il profilo.** Puoi iniziare in locale. Se usi AniList, apri **☰ → Accedi ad AniList → Ottieni il codice AniList**, autorizza l’accesso e incolla il codice in Yoru.
-2. **Trova un titolo.** In **Esplora** trovi le tendenze e le uscite stagionali. In **Cerca** puoi passare dalla ricerca rapida a quella avanzata senza riscrivere il titolo.
+2. **Trova un titolo.** In **Esplora** trovi le tendenze e le uscite stagionali. In **Cerca** i risultati partono dai voti più alti. Puoi passare dalla ricerca rapida a quella avanzata senza riscrivere il titolo.
 3. **Organizza la Home.** Premi **Organizza Home**, sposta le sezioni e conferma con **Salva Home**. Per iniziare, prova a mettere in cima **Continua a guardare**, **Per te** e **Prossimi episodi**.
 
 ## Calendario e notifiche
 
 Il **Calendario** usa i dati di AniList e mostra gli orari locali. Seleziona un giorno e filtra le uscite in base allo stato delle serie nella tua lista.
 
-Per lo stesso episodio puoi ricevere due avvisi distinti dentro Yoru.
+Apri **Notifiche** tra **Aggiornamenti** e **Home**. In **Ricevi notifiche da** puoi scegliere AniList, AnimeUnity, entrambe le fonti o nessuna. La scelta resta salvata anche dopo aver chiuso Yoru.
 
 | Fonte | Cosa indica l’avviso |
 | --- | --- |
 | **AniList** | È arrivato l’orario di messa in onda indicato nel calendario. |
-| **Palinsesto AnimeUnity** | L’episodio risulta disponibile in italiano o con sottotitoli. Le versioni **ITA** e **SUB** sono distinte. |
+| **AnimeUnity** | Il Palinsesto e il controllo diretto del catalogo producono un solo avviso per episodio e lingua. Le versioni **ITA** e **SUB** sono distinte. |
 
-Per attivare il secondo avviso, apri **Estensioni → Installate → Palinsesto AnimeUnity**, premi **Autorizza**, controlla i permessi e attiva il plugin. Puoi verificarne lo stato in **Notifiche → Fonti delle notifiche**.
+Per gli avvisi di AnimeUnity attiva **AnimeUnity** e **Palinsesto AnimeUnity** nelle estensioni installate. Controlla i permessi del plugin e autorizzalo. Yoru verifica la presenza di una sorgente video anche per i film fuori dal Palinsesto. Una scheda vuota non genera un avviso. Al primo controllo Yoru registra i video già presenti senza inviarti gli arretrati.
 
 La campanella conta gli avvisi da leggere degli ultimi sette giorni. Le serie completate o abbandonate sono escluse. Puoi aprire la scheda della serie o segnare tutti gli avvisi come letti.
 
@@ -72,7 +72,8 @@ Nel lettore puoi scegliere lo scorrimento verticale, la pagina singola o la dopp
 ## Libreria e consigli
 
 - **Anime locali** permette di combinare più generi e ordinare per titolo, uscita, valutazione o ultima aggiunta. Su Windows scegli le cartelle in **Impostazioni → Anime locali → Cartelle** e avvia una scansione.
-- **La mia lista** raccoglie anime e manga. Filtra per stato o raccolta, aggiorna i progressi e consulta le statistiche del profilo AniList.
+- **La mia lista** raccoglie anime e manga. Filtra per stato o raccolta e aggiorna i progressi. Qui e in **Anime locali**, Yoru ricorda l’ordinamento, il verso e la vista a griglia o a elenco.
+- **La mia lista → Statistiche** apre il **Diario** per il tuo profilo AniList. Scegli Anime o Manga e seleziona un anno sul grafico per confrontarlo con il precedente. Il riepilogo usa le date di inizio su AniList. Scorri per vedere i totali, i generi preferiti, i voti e la distribuzione dei titoli nella lista.
 - **Per te** calcola sul dispositivo l’affinità dei titoli con i tuoi gusti usando generi, voti e progressi. Se la tua lista è vuota, comincia da **Da scoprire**.
 
 <p align="center">
@@ -85,7 +86,9 @@ Nel lettore puoi scegliere lo scorrimento verticale, la pagina singola o la dopp
 
 ## Estensioni
 
-Al primo avvio della 2.6.0 Yoru aggiunge **AnimeUnity**, **MangaWorld** e **Palinsesto AnimeUnity** se mancano. Conserva le copie esistenti e rispetta le rimozioni successive.
+Al primo avvio Yoru aggiunge **AnimeUnity**, **MangaWorld** e **Palinsesto AnimeUnity** se mancano. Conserva le copie esistenti e rispetta le rimozioni successive.
+
+Le estensioni installate sono raggruppate per tipo. Puoi continuare a cercarle per nome o usare i filtri. Se installi e attivi il plugin facoltativo **Marketplace+** di Bas1874, nel catalogo trovi anche i suoi filtri aggiuntivi.
 
 In **Estensioni → Catalogo** trovi il [Marketplace di Bas1874](https://github.com/Bas1874/Seanime-Marketplace). Yoru aggiorna il catalogo quando lo apri, al ritorno nell’app, quando torna la connessione e ogni 15 minuti mentre è visibile. Puoi anche premere **Aggiorna catalogo**. Le nuove voci compaiono automaticamente e scegli tu quali installare. Se avevi selezionato una fonte personalizzata, la tua scelta rimane attiva.
 
@@ -115,6 +118,8 @@ Con lo stesso account AniList ritrovi liste, voti ed episodi o capitoli registra
 <details>
 <summary><strong>Come personalizzo il player e l’aspetto di Yoru?</strong></summary>
 
+Su Windows il menu è impostato su **Sempre aperto** alla prima installazione. Puoi scegliere **Al passaggio del mouse** nel menu laterale. Durante la riproduzione il cursore si nasconde dopo un secondo di inattività.
+
 Nel player apri l’icona dei cursori per regolare velocità, lingue e comandi. Su Windows puoi modificare i tasti in **Scorciatoie**. Su Android un doppio tocco ai lati del video sposta la riproduzione di 10 secondi.
 
 In **Impostazioni → Aspetto** puoi cambiare tema, colori, banner e sfondo. Puoi usare anche una GIF o un video in loop senza audio.
@@ -132,4 +137,4 @@ In **Impostazioni → Aspetto** puoi cambiare tema, colori, banner e sfondo. Puo
 
 Yoru è un progetto indipendente basato su [Seanime](https://github.com/5rahim/seanime). La traduzione locale delle trame utilizza Bergamot e il modello inglese–italiano di Mozilla.
 
-I [sorgenti di Yoru 2.6.0](https://github.com/Kijiiin/Yoru/releases/download/v2.6.0/Yoru-2.6.0-Sorgenti.zip) includono Windows e Android, le istruzioni di compilazione in `LEGGIMI-2.6.0.md`, la licenza **GNU GPL v3 o successiva** in `upstream/LICENSE` e le attribuzioni del motore di traduzione in `upstream/seanime-denshi/plot-engine/NOTICE.txt`.
+I [sorgenti di Yoru 2.6.1](https://github.com/Kijiiin/Yoru/releases/download/v2.6.1/Yoru-2.6.1-Sorgenti.zip) includono Windows e Android, le istruzioni di compilazione in `LEGGIMI-2.6.1.md`, la licenza **GNU GPL v3 o successiva** in `upstream/LICENSE` e le attribuzioni del motore di traduzione in `upstream/seanime-denshi/plot-engine/NOTICE.txt`.
