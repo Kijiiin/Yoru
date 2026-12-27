@@ -1,139 +1,135 @@
 <p align="center">
-  <img src="docs/yoru/logo.svg" width="82" alt="">
+  <img src="docs/yoru/logo.svg" width="88" alt="">
 </p>
 
 <h1 align="center">Yoru</h1>
 
-<p align="center"><strong>Anime e manga su Windows e Android</strong></p>
-
 <p align="center">
-  <a href="https://github.com/Kijiiin/Yoru/releases"><strong>Scarica Yoru</strong></a> ·
-  <a href="#primi-passi">Primi passi</a> ·
-  <a href="#per-te">Per te</a> ·
-  <a href="#aggiornamenti">Aggiornamenti</a>
+  <strong>La tua libreria di anime e manga su Windows e Android</strong><br>
+  Riprendi un episodio, continua un capitolo e scopri quando esce il prossimo.
 </p>
 
-**Yoru** riunisce in un’unica app la tua libreria di anime e manga, il calendario delle uscite e i consigli personalizzati. Riprendi un episodio dal punto in cui ti eri fermato, leggi un capitolo o scopri una serie in base ai tuoi gusti. Puoi usare i tuoi file, collegare [AniList](https://anilist.co/) e aggiungere sorgenti online tramite estensioni.
+<p align="center">
+  <a href="https://github.com/Kijiiin/Yoru/releases/latest"><strong>Scarica Yoru</strong></a> ·
+  <a href="#primi-passi">Primi passi</a> ·
+  <a href="#calendario-e-notifiche">Notifiche</a> ·
+  <a href="#manga">Manga</a> ·
+  <a href="#suggerimenti">Suggerimenti</a>
+</p>
 
-Su Android l’app funziona anche a PC spento. Ogni dispositivo ha il proprio profilo locale.
+**Yoru** riunisce la tua libreria, le liste di [AniList](https://anilist.co/) e il calendario delle uscite. Puoi usare i file sul dispositivo, aggiungere sorgenti con le estensioni e organizzare la Home come preferisci. Su Android puoi usare Yoru anche a PC spento.
+
+> **Novità della [2.6.0](https://github.com/Kijiiin/Yoru/releases/tag/v2.6.0)**  
+> La campanella distingue la messa in onda di un episodio dalla sua disponibilità su AnimeUnity. Manga ha una pagina personalizzabile e un lettore con zoom fino al 400%. Dal menu puoi anche inviare un suggerimento allo sviluppatore.
 
 <p align="center">
-  <img src="docs/yoru/yoru-windows.png" width="100%" alt="La pagina Per te su Windows con il menu laterale, il banner e i consigli personalizzati">
-  <br>
-  <sub>La pagina Per te su Windows con un profilo di anteprima.</sub>
+  <img src="docs/yoru/yoru-windows.png" width="100%" alt="La pagina Per te su Windows con il menu laterale e i consigli personalizzati">
 </p>
 
 ## Installazione
 
-Apri le [release di Yoru](https://github.com/Kijiiin/Yoru/releases) e cerca la versione stabile più recente che include il file per il tuo dispositivo. Windows e Android ricevono aggiornamenti indipendenti. I nomi qui sotto si riferiscono alla versione **2.5.8**.
-
-| Dispositivo | File da scaricare | Come installarlo |
+| Dispositivo | Scarica Yoru 2.6.0 | Installazione |
 | --- | --- | --- |
-| Windows x64 | `Yoru-Setup-2.5.8-Windows-x64.exe` | Se Yoru è aperta, chiudila anche dall’area di notifica. Avvia il programma di installazione e apri Yoru dal menu Start. |
-| Android 8 o successivo a 64 bit (ARM64 o x86_64) | `Yoru-2.5.8-Android.apk` | Apri l’APK sul dispositivo e conferma l’installazione. Se hai già Yoru, scegli **Aggiorna** per conservare i dati locali. |
+| **Windows x64** | [Scarica il setup .exe](https://github.com/Kijiiin/Yoru/releases/download/v2.6.0/Yoru-Setup-2.6.0-Windows-x64.exe) | Chiudi Yoru anche dall’area di notifica, avvia il setup e riapri l’app dal menu Start. |
+| **Android 8 o successivo** · ARM64 o x86-64 | [Scarica il file .apk](https://github.com/Kijiiin/Yoru/releases/download/v2.6.0/Yoru-2.6.0-Android.apk) | Apri l’APK sul dispositivo. Se Yoru è già installato, scegli **Aggiorna** per conservare i dati locali. |
 
-Per installare l’app basta l’EXE o l’APK. Su Android mantieni aggiornato **Android System WebView**. Su Windows il file `yoru-windows.json` viene letto dall’app per verificare gli aggiornamenti. L’installer 2.5.8 è privo di firma Authenticode.
+Per installare Yoru basta il file del tuo dispositivo. Su Android tieni aggiornato **Android System WebView**. Il setup Windows è privo di firma Authenticode e Windows potrebbe mostrare un avviso sull’autore.
 
 ## Primi passi
 
-1. **Collega AniList, se lo usi.** Apri **☰ → Accedi ad AniList → Ottieni il codice AniList**. Autorizza l’accesso, incolla il codice in Yoru e premi **Continua**. Ritroverai le tue liste, i voti e i progressi.
-2. **Scegli da dove iniziare.** Apri **Esplora** per scoprire nuovi anime, **Anime locali** per i video sul dispositivo o **Manga** per le tue letture.
-3. **Componi la Home.** Premi **Organizza Home**, aggiungi le sezioni che preferisci, trascinale nell’ordine desiderato e conferma con **Salva Home**.
+1. **Scegli il profilo.** Puoi iniziare in locale. Se usi AniList, apri **☰ → Accedi ad AniList → Ottieni il codice AniList**, autorizza l’accesso e incolla il codice in Yoru.
+2. **Trova un titolo.** In **Esplora** trovi le tendenze e le uscite stagionali. In **Cerca** puoi passare dalla ricerca rapida a quella avanzata senza riscrivere il titolo.
+3. **Organizza la Home.** Premi **Organizza Home**, sposta le sezioni e conferma con **Salva Home**. Per iniziare, prova a mettere in cima **Continua a guardare**, **Per te** e **Prossimi episodi**.
 
-Una combinazione da provare è **Continua a guardare**, **Per te** e **Prossimi episodi**. In questo modo trovi prima la serie che stai seguendo, poi qualche proposta nuova e infine le prossime uscite.
+## Calendario e notifiche
 
-## Per te
+Il **Calendario** usa i dati di AniList e mostra gli orari locali. Seleziona un giorno e filtra le uscite in base allo stato delle serie nella tua lista.
 
-Apri **☰ → Per te**, subito sotto **Home**. La pagina è disponibile anche senza il riquadro nella Home. Trascina il banner o i caroselli con il mouse su Windows, oppure scorri con il dito su Android.
+Per lo stesso episodio puoi ricevere due avvisi distinti dentro Yoru.
 
-Yoru usa il catalogo AniList e calcola i suggerimenti sul dispositivo in base a generi, voti e progressi della tua lista. La percentuale sulla locandina indica l’affinità stimata con i tuoi gusti. Quando la lista è ancora vuota, puoi iniziare da **Da scoprire**.
-
-| Sezione | Cosa trovi |
+| Fonte | Cosa indica l’avviso |
 | --- | --- |
-| **Scelti per te** | I titoli più vicini ai tuoi gusti. |
-| **Perché hai visto…** | Suggerimenti legati a una serie che hai visto o stai seguendo. |
-| **Dalla tua lista** | Anime che hai già messo in programma. |
-| **Gemme nascoste** | Serie e film conclusi, meno popolari, con voto medio superiore a 72 su 100. |
-| **Novità per te** | Anime in onda che potrebbero interessarti. |
-| **Prova qualcosa di diverso** | Proposte fuori dai generi che guardi più spesso. |
+| **AniList** | È arrivato l’orario di messa in onda indicato nel calendario. |
+| **Palinsesto AnimeUnity** | L’episodio risulta disponibile in italiano o con sottotitoli. Le versioni **ITA** e **SUB** sono distinte. |
 
-Il riquadro **Per te** nella Home propone solo titoli che non hai in lista. Nella pagina completa, quelli che hai in programma compaiono solo in **Dalla tua lista**.
+Per attivare il secondo avviso, apri **Estensioni → Installate → Palinsesto AnimeUnity**, premi **Autorizza**, controlla i permessi e attiva il plugin. Puoi verificarne lo stato in **Notifiche → Fonti delle notifiche**.
 
-Yoru cerca di mostrare una sola stagione per serie, preferendo la prima. Se ne hai già una in lista, evita di suggerirti le altre. Il raggruppamento dipende dai titoli e dai collegamenti tra stagioni presenti nel catalogo. Dai consigli sono escluse le produzioni che AniList contrassegna con il codice `CN`.
+La campanella conta gli avvisi da leggere degli ultimi sette giorni. Le serie completate o abbandonate sono escluse. Puoi aprire la scheda della serie o segnare tutti gli avvisi come letti.
 
-- **Aggiorna** rinnova subito i consigli senza modificare le liste su AniList. Se le alternative sono poche, qualche titolo può ricomparire.
-- **Organizza Per te** permette di riordinare e nascondere le righe, scegliere quanti titoli mostrare e attivare o disattivare il banner. Conferma con **Salva Per te**.
-- **Non mi interessa** nasconde un consiglio sul dispositivo. Per recuperarlo, apri **Come funziona → Suggerimenti nascosti**.
+## Manga
 
-Per aggiungere i consigli anche alla Home, scegli **Organizza Home → Aggiungi sezione → Per te**. Scegli griglia o carosello e l’affinità minima, poi premi **Fine → Salva Home**. La frequenza di rinnovo vale anche per la pagina dedicata. L’intervallo iniziale è di **24 ore** e puoi cambiarlo in 6 ore, 12 ore, 3 giorni o una settimana.
+Con **Manga → Organizza** scegli il banner, sposti le sezioni e alterni griglie e caroselli. Premi **Salva Manga** per conservare la disposizione separatamente dalla Home. Per ritrovare subito il capitolo in corso, sposta **Continua a leggere** al primo posto.
 
-## Libreria, manga e calendario
+Nel lettore puoi scegliere lo scorrimento verticale, la pagina singola o la doppia pagina in orizzontale. Puoi anche cambiare il verso di lettura e riprendere dalla pagina salvata.
 
-- **Anime locali** mostra le locandine della raccolta indicizzata. Su Windows configura **Impostazioni → Anime locali → Cartelle** e avvia una scansione. Seleziona una locandina per aprire gli episodi della serie.
-- **Manga** raccoglie le tue letture. Puoi leggere capitoli locali o usare una sorgente compatibile e tenere traccia dei progressi.
-- In **Le mie liste** puoi organizzare ciò che segui, aggiornare i voti e ritrovare i titoli salvati per dopo.
-- **Calendario** mostra le prossime uscite. Puoi aggiungere alla Home anche **Appena trasmessi**, **Seguiti da recuperare** e, con l’estensione dedicata, **Palinsesto AnimeUnity**.
-
-## Player e comandi
-
-Nel lettore integrato puoi scegliere le tracce audio, i sottotitoli e la qualità video quando la sorgente offre più opzioni. Apri l’icona dei cursori per regolare la velocità, le lingue preferite e i comandi.
-
-| Funzione | Windows | Android |
+| Azione | Windows | Android |
 | --- | --- | --- |
-| Mostrare i comandi | Porta il mouse nella parte bassa del video a schermo intero. | Tocca una volta il video. |
-| Spostarsi nel video | Usa la barra di avanzamento o le scorciatoie configurabili. | Tocca due volte a sinistra o a destra per saltare di 10 secondi. |
+| Scorrere banner e caroselli | Trascina con il tasto sinistro del mouse. | Scorri con un dito. |
+| Ingrandire un dettaglio | Punta il cursore e usa **Ctrl + rotellina**. | Allarga due dita sul dettaglio o tocca due volte. |
+| Spostare la pagina ingrandita | Trascina con il tasto sinistro. | Trascina con un dito. |
+| Tornare al 100% | Clicca sulla percentuale dello zoom. | Tocca la percentuale dello zoom. |
 
-**Auto Next** avvia l’episodio successivo. **AutoFullscreen** apre il video a schermo intero. Con **Picture in Picture** puoi continuare a guardare in una finestra ridotta sui dispositivi compatibili. Su Android tocca la finestra per visualizzare i comandi.
+## Libreria e consigli
 
-## Aspetto e lingua
-
-In **Impostazioni → Aspetto** puoi cambiare tema e colori, scegliere un banner e usare come sfondo una foto, una GIF o un video in loop senza audio. L’anteprima indica la risoluzione consigliata per il tuo schermo. Puoi regolare opacità, sfocatura e adattamento.
-
-Su Windows puoi tenere il menu **Sempre aperto** oppure farlo comparire **Al passaggio del mouse** avvicinando il puntatore al bordo superiore o sinistro.
-
-**Trame in italiano** traduce sul dispositivo le sinossi e le descrizioni degli episodi dall’inglese. La traduzione funziona anche offline per i testi già disponibili. Per leggere gli originali, disattivala in **Impostazioni → Generali → Contenuti**. Nella stessa schermata puoi nascondere spoiler e voti del pubblico.
-
-### Yoru su Android
+- **Anime locali** permette di combinare più generi e ordinare per titolo, uscita, valutazione o ultima aggiunta. Su Windows scegli le cartelle in **Impostazioni → Anime locali → Cartelle** e avvia una scansione.
+- **La mia lista** raccoglie anime e manga. Filtra per stato o raccolta, aggiorna i progressi e consulta le statistiche del profilo AniList.
+- **Per te** calcola sul dispositivo l’affinità dei titoli con i tuoi gusti usando generi, voti e progressi. Se la tua lista è vuota, comincia da **Da scoprire**.
 
 <p align="center">
-  <img src="docs/yoru/yoru-android.png" width="31%" alt="I consigli della pagina Per te su Android">
-  <img src="docs/yoru/organizza.png" width="31%" alt="La schermata Organizza Per te con i controlli per spostare e nascondere le sezioni">
-  <img src="docs/yoru/sfondo.png" width="31%" alt="La scelta dello sfondo personalizzato nelle impostazioni di Android">
+  <img src="docs/yoru/yoru-android.png" width="31%" alt="Consigli di Per te su Android">
+  <img src="docs/yoru/organizza.png" width="31%" alt="Riordino delle sezioni di Per te">
+  <img src="docs/yoru/sfondo.png" width="31%" alt="Scelta dello sfondo personalizzato">
   <br>
-  <sub>Per te · Organizza Per te · Sfondo personalizzato</sub>
+  <sub>Yoru su Android · Per te, organizzazione delle sezioni e sfondo personalizzato</sub>
 </p>
 
-## Estensioni e servizi
+## Estensioni
 
-Yoru non include un catalogo di video o capitoli pronti da riprodurre. Puoi usare i tuoi file o configurare sorgenti a cui hai accesso. In **Estensioni → Aggiungi estensioni** inserisci l’indirizzo del manifest o di un repository di estensioni. Controlla la provenienza e i permessi richiesti.
+Al primo avvio della 2.6.0 Yoru aggiunge **AnimeUnity**, **MangaWorld** e **Palinsesto AnimeUnity** se mancano. Conserva le copie esistenti e rispetta le rimozioni successive.
 
-Tra le opzioni avanzate trovi lettori esterni, transcodifica, client torrent, servizi debrid e integrazioni come Discord. La disponibilità dipende dalla piattaforma, dai programmi installati e dai servizi configurati.
+In **Estensioni → Catalogo** trovi il [Marketplace di Bas1874](https://github.com/Bas1874/Seanime-Marketplace). Yoru aggiorna il catalogo quando lo apri, al ritorno nell’app, quando torna la connessione e ogni 15 minuti mentre è visibile. Puoi anche premere **Aggiorna catalogo**. Le nuove voci compaiono automaticamente e scegli tu quali installare. Se avevi selezionato una fonte personalizzata, la tua scelta rimane attiva.
+
+Le schede del catalogo contengono informazioni sui titoli. Per guardare episodi o leggere capitoli servono file locali o una sorgente compatibile a cui hai accesso. Controlla la provenienza e i permessi delle estensioni prima di attivarle.
 
 ## Aggiornamenti
 
-1. Apri **☰ → Aggiornamenti**.
-2. Inserisci `Kijiiin/Yoru` nel campo **Repository GitHub** e premi **Salva e controlla**.
-3. Quando trovi una nuova versione, scegli **Scarica aggiornamento**, poi **Installa e riavvia** su Windows o **Installa aggiornamento** su Android.
+Il **pallino rosso** su **Aggiornamenti** segnala una nuova versione disponibile per il tuo dispositivo. Apri **☰ → Aggiornamenti**, scegli **Scarica aggiornamento** e conferma l’installazione. In **Novità** puoi rileggere le modifiche di ogni versione.
 
-Dopo la configurazione Yoru controlla le release all’avvio e ogni sei ore mentre l’app è attiva. Puoi anche premere **Cerca aggiornamenti**. Non serve un account GitHub.
+Il repository predefinito è `Kijiiin/Yoru`. Se lo hai scollegato, inseriscilo nel campo **Repository GitHub** e premi **Salva e controlla**. Puoi verificare le uscite in qualsiasi momento con **Cerca aggiornamenti**. Su Windows Yoru usa il manifesto firmato `yoru-windows.json` per controllare il setup.
+
+## Suggerimenti
+
+Hai un’idea o hai trovato un problema? Apri **Suggerimenti** in cima al menu, scrivi il messaggio e premi **Rileggi**. Solo dopo **Conferma e invia**, **Yoru_Bot** recapita il testo allo sviluppatore in un canale Discord privato.
+
+Se segnali un problema, indica il dispositivo, la versione di Yoru e i passaggi per riprodurlo. Evita password, codici di accesso e dati personali.
 
 ## Domande frequenti
 
-**Posso usare Yoru senza AniList?**  
-Sì. Puoi partire con un profilo locale e collegare l’account in seguito.
+<details>
+<summary><strong>Cosa ritrovo passando dal PC al telefono?</strong></summary>
 
-**Perché vedo la scheda di un anime ma non gli episodi?**  
-La scheda proviene dal catalogo. Per guardare gli episodi occorrono file riconosciuti nella libreria o una sorgente compatibile configurata in Yoru.
+Con lo stesso account AniList ritrovi liste, voti ed episodi o capitoli registrati. Il minuto esatto di riproduzione, la pagina del capitolo, i file, le estensioni, gli sfondi e le disposizioni personalizzate restano sul singolo dispositivo.
 
-**Se collego lo stesso account sul telefono e sul PC, cosa ritrovo?**  
-AniList sincronizza le liste, i voti e il numero di episodi visti o capitoli letti registrati sull’account. Il minuto esatto di riproduzione, i file, le estensioni, gli sfondi e la disposizione delle schermate restano sul singolo dispositivo.
+</details>
+
+<details>
+<summary><strong>Come personalizzo il player e l’aspetto di Yoru?</strong></summary>
+
+Nel player apri l’icona dei cursori per regolare velocità, lingue e comandi. Su Windows puoi modificare i tasti in **Scorciatoie**. Su Android un doppio tocco ai lati del video sposta la riproduzione di 10 secondi.
+
+In **Impostazioni → Aspetto** puoi cambiare tema, colori, banner e sfondo. Puoi usare anche una GIF o un video in loop senza audio.
+
+</details>
+
+<details>
+<summary><strong>Che cosa traduce Yoru?</strong></summary>
+
+**Trame in italiano** traduce sul dispositivo le sinossi e le descrizioni degli episodi dall’inglese. Puoi disattivarla in **Impostazioni → Generali → Contenuti**. Le pagine dei manga rimangono nella lingua fornita dalla sorgente.
+
+</details>
 
 ## Progetto e licenza
 
 Yoru è un progetto indipendente basato su [Seanime](https://github.com/5rahim/seanime). La traduzione locale delle trame utilizza Bergamot e il modello inglese–italiano di Mozilla.
 
-I sorgenti Windows e Android sono distribuiti insieme negli allegati delle [release](https://github.com/Kijiiin/Yoru/releases). Per la versione 2.5.8 cerca `Yoru-2.5.8-Sorgenti.zip`.
-
-Nell’archivio trovi `upstream/LICENSE` con il testo della **GNU GPL v3 o successiva** e `upstream/seanime-denshi/plot-engine/NOTICE.txt` con le attribuzioni del motore di traduzione.
-
-<sub>Guida aggiornata per Yoru 2.5.8.</sub>
+I [sorgenti di Yoru 2.6.0](https://github.com/Kijiiin/Yoru/releases/download/v2.6.0/Yoru-2.6.0-Sorgenti.zip) includono Windows e Android, le istruzioni di compilazione in `LEGGIMI-2.6.0.md`, la licenza **GNU GPL v3 o successiva** in `upstream/LICENSE` e le attribuzioni del motore di traduzione in `upstream/seanime-denshi/plot-engine/NOTICE.txt`.
