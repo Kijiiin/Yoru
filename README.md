@@ -19,8 +19,8 @@
 
 **Yoru** riunisce la tua libreria, le liste di [AniList](https://anilist.co/) e il calendario delle uscite. Puoi usare i file sul dispositivo, aggiungere sorgenti con le estensioni e organizzare la Home come preferisci. Su Android puoi usare Yoru anche a PC spento.
 
-> **Novità della [2.6.1](https://github.com/Kijiiin/Yoru/releases/tag/v2.6.1)**  
-> Con **Diario** puoi confrontare anime e manga iniziati anno per anno. Scegli da quali fonti ricevere notifiche e scopri quando un film diventa disponibile anche se manca dal Palinsesto. In **Cerca** trovi per primi i titoli con i voti più alti.
+> **Novità della [2.6.2](https://github.com/Kijiiin/Yoru/releases/tag/v2.6.2)**  
+> La versione **2.6.2** corregge l’apertura del **Diario** in **La mia lista → Statistiche** su Windows e Android. Puoi consultare anche un solo anno di attività.
 
 <p align="center">
   <img src="docs/yoru/yoru-windows.png" width="100%" alt="La pagina Per te su Windows con il menu laterale e i consigli personalizzati">
@@ -28,10 +28,10 @@
 
 ## Installazione
 
-| Dispositivo | Scarica Yoru 2.6.1 | Installazione |
+| Dispositivo | Scarica Yoru 2.6.2 | Installazione |
 | --- | --- | --- |
-| **Windows x64** | [Scarica il setup .exe](https://github.com/Kijiiin/Yoru/releases/download/v2.6.1/Yoru-Setup-2.6.1-Windows-x64.exe) | Chiudi Yoru anche dall’area di notifica, avvia il setup e riapri l’app dal menu Start. |
-| **Android 8 o successivo** · ARM64 o x86-64 | [Scarica il file .apk](https://github.com/Kijiiin/Yoru/releases/download/v2.6.1/Yoru-2.6.1-Android.apk) | Apri l’APK sul dispositivo. Se Yoru è già installato, scegli **Aggiorna** per conservare i dati locali. |
+| **Windows x64** | [Scarica il setup .exe](https://github.com/Kijiiin/Yoru/releases/download/v2.6.2/Yoru-Setup-2.6.2-Windows-x64.exe) | Chiudi Yoru anche dall’area di notifica, avvia il setup e riapri l’app dal menu Start. |
+| **Android 8 o successivo** · ARM64 o x86-64 | [Scarica il file .apk](https://github.com/Kijiiin/Yoru/releases/download/v2.6.2/Yoru-2.6.2-Android.apk) | Apri l’APK sul dispositivo. Se Yoru è già installato, scegli **Aggiorna** per conservare i dati locali. |
 
 Per installare Yoru basta il file del tuo dispositivo. Su Android tieni aggiornato **Android System WebView**. Il setup Windows è privo di firma Authenticode e Windows potrebbe mostrare un avviso sull’autore.
 
@@ -137,4 +137,4 @@ In **Impostazioni → Aspetto** puoi cambiare tema, colori, banner e sfondo. Puo
 
 Yoru è un progetto indipendente basato su [Seanime](https://github.com/5rahim/seanime). La traduzione locale delle trame utilizza Bergamot e il modello inglese–italiano di Mozilla.
 
-I [sorgenti di Yoru 2.6.1](https://github.com/Kijiiin/Yoru/releases/download/v2.6.1/Yoru-2.6.1-Sorgenti.zip) includono Windows e Android, le istruzioni di compilazione in `LEGGIMI-2.6.1.md`, la licenza **GNU GPL v3 o successiva** in `upstream/LICENSE` e le attribuzioni del motore di traduzione in `upstream/seanime-denshi/plot-engine/NOTICE.txt`.
+I [sorgenti di Yoru 2.6.2](https://github.com/Kijiiin/Yoru/releases/download/v2.6.2/Yoru-2.6.2-Sorgenti.zip) includono Windows e Android, le istruzioni di compilazione in `LEGGIMI-2.6.2.md`, la licenza **GNU GPL v3 o successiva** in `upstream/LICENSE` e le attribuzioni del motore di traduzione in `upstream/seanime-denshi/plot-engine/NOTICE.txt`.
